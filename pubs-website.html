@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singapore Pubs Guide</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f4f4;
+        color: #333;
+    }
+
+    header {
+        background: #1f2937;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        background: #111827;
+        padding: 12px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    .hero {
+        background: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1200')
+        center/cover;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        background: rgba(0,0,0,0.6);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 40px auto;
+    }
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #1f2937;
+    }
+
+    .pub-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+
+    .pub-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .pub-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .pub-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .pub-content {
+        padding: 20px;
+    }
+
+    .pub-content h3 {
+        margin-bottom: 10px;
+    }
+
+    .pub-content p {
+        margin-bottom: 15px;
+        color: #666;
+    }
+
+    .btn {
+        display: inline-block;
+        background: #f59e0b;
+        color: white;
+        padding: 10px 18px;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    .about {
+        text-align: center;
+        padding: 50px 20px;
+        background: white;
+        margin-top: 40px;
+    }
+
+    footer {
+        background: #111827;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Singapore Pubs Guide</h1>
+    <p>Discover Popular Pubs & Nightlife Across Singapore</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#pubs">Pubs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Experience Singapore's Best Pubs</h1>
+</section>
+
+<div class="container" id="pubs">
+    <h2 class="section-title">Featured Pubs</h2>
+
+    <div class="pub-grid">
+
+        <div class="pub-card">
+            <img src="https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?w=800" alt="Pub">
+            <div class="pub-content">
+                <h3>Riverside Pub</h3>
+                <p>Enjoy craft beers, live music, and a vibrant atmosphere near the river.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="pub-card">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800" alt="Pub">
+            <div class="pub-content">
+                <h3>Downtown Tap House</h3>
+                <p>Modern interiors, premium drinks, and exciting weekly events.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="pub-card">
+            <img src="https://images.unsplash.com/photo-1516997121675-4c2d1684aa3e?w=800" alt="Pub">
+            <div class="pub-content">
+                <h3>Skyline Lounge</h3>
+                <p>Relax with cocktails and city skyline views in a stylish setting.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2>About Singapore Pubs Guide</h2>
+    <p>
+        Singapore Pubs Guide helps locals and visitors discover great pubs,
+        happy hour deals, live entertainment, and nightlife experiences across
+        the city. Browse venues, compare offerings, and plan your next night out.
+    </p>
+</section>
+
+<footer id="contact">
+    <h3>Contact Us</h3>
+    <p>Email: info@singaporepubsguide.com</p>
+    <p>Phone: +65 1234 5678</p>
+    <p>&copy; 2026 Singapore Pubs Guide. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
